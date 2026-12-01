@@ -54,8 +54,8 @@
                 "id": 936371491,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-09-28T07:31:50Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T00:13:11Z",
+                "open_issues": 1,
                 "owner": "SeekingDream",
                 "repo": "Static-to-Dynamic-LLMEval",
                 "stars": 492,
@@ -91,7 +91,7 @@
                 "language": "TeX",
                 "license": null,
                 "last_commit": "2025-03-02T10:35:09Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "IAAR-Shanghai",
                 "repo": "Awesome-Attention-Heads",
                 "stars": 414,
@@ -174,7 +174,7 @@
                 "id": 536490220,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2025-05-21T06:44:22Z",
+                "last_commit": "2026-12-01T02:11:51Z",
                 "open_issues": 0,
                 "owner": "zjunlp",
                 "repo": "Prompt4ReasoningPapers",
@@ -331,7 +331,7 @@
                 "open_issues": 13,
                 "owner": "suzgunmirac",
                 "repo": "BIG-Bench-Hard",
-                "stars": 579,
+                "stars": 580,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:15.268Z"
@@ -702,7 +702,7 @@
                 "open_issues": 12,
                 "owner": "princeton-nlp",
                 "repo": "tree-of-thought-llm",
-                "stars": 6088,
+                "stars": 6090,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -729,7 +729,7 @@
                 "open_issues": 11,
                 "owner": "amazon-science",
                 "repo": "auto-cot",
-                "stars": 2057,
+                "stars": 2056,
                 "topics": [
                   "chain-of-thought",
                   "gpt-3",
@@ -853,7 +853,7 @@
                 "open_issues": 3,
                 "owner": "scofield7419",
                 "repo": "THOR-ISA",
-                "stars": 293,
+                "stars": 300,
                 "topics": [
                   "chain-of-thought",
                   "reasoning",
@@ -878,7 +878,7 @@
                 "open_issues": 13,
                 "owner": "StonyBrookNLP",
                 "repo": "ircot",
-                "stars": 287,
+                "stars": 288,
                 "topics": [
                   "chain-of-thought",
                   "large-language-models",
@@ -1077,7 +1077,7 @@
                 "open_issues": 5,
                 "owner": "karthikv792",
                 "repo": "LLMs-Planning",
-                "stars": 477,
+                "stars": 478,
                 "topics": [
                   "benchmark-suite",
                   "llms",
@@ -1346,11 +1346,11 @@
                 "id": 151619717,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:02:30Z",
-                "open_issues": 2025,
+                "last_commit": "2026-11-30T23:25:38Z",
+                "open_issues": 2026,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39595,
+                "stars": 39618,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -1375,7 +1375,7 @@
                 "open_issues": 262,
                 "owner": "chenfei-wu",
                 "repo": "TaskMatrix",
-                "stars": 33878,
+                "stars": 33874,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:15.268Z"
@@ -1817,10 +1817,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-07-31T02:38:24Z",
-            "open_issues": 518,
+            "open_issues": 516,
             "owner": "Hannibal046",
             "repo": "Awesome-LLM",
-            "stars": 27525,
+            "stars": 27530,
             "topics": []
           },
           "first_seen": "2026-08-28T06:17:15.268Z"
@@ -1866,7 +1866,7 @@
             "id": 536490220,
             "language": null,
             "license": "MIT",
-            "last_commit": "2025-05-21T06:44:22Z",
+            "last_commit": "2026-12-01T02:11:51Z",
             "open_issues": 0,
             "owner": "zjunlp",
             "repo": "Prompt4ReasoningPapers",
@@ -2072,7 +2072,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:40:47.941Z",
+    "last_updated": "2026-12-01T11:09:35.607Z",
     "original_repository_info": {
       "archived": false,
       "description": "From Chain-of-Thought prompting to OpenAI o1 and DeepSeek-R1 🍓",
@@ -2081,10 +2081,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-04-20T00:57:27Z",
-      "open_issues": 31,
+      "open_issues": 33,
       "owner": "atfortes",
       "repo": "Awesome-LLM-Reasoning",
-      "stars": 3715,
+      "stars": 3717,
       "topics": [
         "awesome",
         "chain-of-thought",
